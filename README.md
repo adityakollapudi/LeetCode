@@ -109,6 +109,7 @@ Readme.md file
 | [0202-happy-number](https://github.com/adityakollapudi/LeetCode/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/adityakollapudi/LeetCode/tree/master/0204-count-primes) |
 | [0263-ugly-number](https://github.com/adityakollapudi/LeetCode/tree/master/0263-ugly-number) |
+| [0326-power-of-three](https://github.com/adityakollapudi/LeetCode/tree/master/0326-power-of-three) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/adityakollapudi/LeetCode/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/adityakollapudi/LeetCode/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3870-count-commas-in-range](https://github.com/adityakollapudi/LeetCode/tree/master/3870-count-commas-in-range) |
@@ -210,6 +211,7 @@ Readme.md file
 | [0002-add-two-numbers](https://github.com/adityakollapudi/LeetCode/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/adityakollapudi/LeetCode/tree/master/0050-powx-n) |
 | [0143-reorder-list](https://github.com/adityakollapudi/LeetCode/tree/master/0143-reorder-list) |
+| [0326-power-of-three](https://github.com/adityakollapudi/LeetCode/tree/master/0326-power-of-three) |
 ## Divide and Conquer
 |  |
 | ------- |
