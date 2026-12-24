@@ -109,6 +109,7 @@ Readme.md file
 | [0202-happy-number](https://github.com/adityakollapudi/LeetCode/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/adityakollapudi/LeetCode/tree/master/0204-count-primes) |
 | [0263-ugly-number](https://github.com/adityakollapudi/LeetCode/tree/master/0263-ugly-number) |
+| [0319-bulb-switcher](https://github.com/adityakollapudi/LeetCode/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/adityakollapudi/LeetCode/tree/master/0326-power-of-three) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/adityakollapudi/LeetCode/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/adityakollapudi/LeetCode/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
@@ -366,4 +367,8 @@ Readme.md file
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/adityakollapudi/LeetCode/tree/master/0039-combination-sum) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/adityakollapudi/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
