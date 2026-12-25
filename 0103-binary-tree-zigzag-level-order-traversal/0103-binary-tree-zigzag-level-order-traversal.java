@@ -15,29 +15,25 @@
  */
 class Solution {
     public List<List<Integer>> zigzagLevelOrder(TreeNode root) {
-        if(root==null) return new ArrayList<>();
-        int itr=0;
+        List<List<Integer>> li = new ArrayList<>();
+        if (root == null) return li;
         Queue<TreeNode> qu=new LinkedList<>();
-        List<List<Integer>> li=new ArrayList<>();
-        qu.offer(root);
+        qu.add(root);
+        int itr=0;
         while(!qu.isEmpty()){
             int size=qu.size();
-            ArrayList<Integer> l1=new ArrayList<>();
+            List<Integer> l1=new ArrayList<>();
             for(int i=0;i<size;i++){
-                TreeNode node=qu.poll();
-                l1.add(node.val);
-                if(node.left!=null){
-                    qu.offer(node.left);
-                }
-                if(node.right!=null){
-                    qu.offer(node.right);
-                }
+                TreeNode temp=qu.poll();
+                if(temp.left!=null)qu.add(temp.left);
+                if(temp.right!=null)qu.add(temp.right);
+                l1.add(temp.val);
             }
             if(itr%2!=0){
-                Collections.reverse(l1);
+                l1=l1.reversed();
             }
             li.add(l1);
-            itr+=1;
+            itr++;
         }
         return li;
     }
