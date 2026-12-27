@@ -118,6 +118,7 @@ Readme.md file
 | [3345-smallest-divisible-digit-product-i](https://github.com/adityakollapudi/LeetCode/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/adityakollapudi/LeetCode/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3870-count-commas-in-range](https://github.com/adityakollapudi/LeetCode/tree/master/3870-count-commas-in-range) |
+| [3894-traffic-signal-color](https://github.com/adityakollapudi/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Enumeration
 |  |
 | ------- |
@@ -137,6 +138,7 @@ Readme.md file
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/adityakollapudi/LeetCode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/adityakollapudi/LeetCode/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/adityakollapudi/LeetCode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
+| [3894-traffic-signal-color](https://github.com/adityakollapudi/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Tree
 |  |
 | ------- |
@@ -284,6 +286,7 @@ Readme.md file
 | ------- |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/adityakollapudi/LeetCode/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3842-toggle-light-bulbs](https://github.com/adityakollapudi/LeetCode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/adityakollapudi/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
