@@ -130,6 +130,7 @@ Readme.md file
 | ------- |
 | [0012-integer-to-roman](https://github.com/adityakollapudi/LeetCode/tree/master/0012-integer-to-roman) |
 | [0020-valid-parentheses](https://github.com/adityakollapudi/LeetCode/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/adityakollapudi/LeetCode/tree/master/0022-generate-parentheses) |
 | [0058-length-of-last-word](https://github.com/adityakollapudi/LeetCode/tree/master/0058-length-of-last-word) |
 | [0299-bulls-and-cows](https://github.com/adityakollapudi/LeetCode/tree/master/0299-bulls-and-cows) |
 | [0392-is-subsequence](https://github.com/adityakollapudi/LeetCode/tree/master/0392-is-subsequence) |
@@ -290,6 +291,7 @@ Readme.md file
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/adityakollapudi/LeetCode/tree/master/0022-generate-parentheses) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/adityakollapudi/LeetCode/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0392-is-subsequence](https://github.com/adityakollapudi/LeetCode/tree/master/0392-is-subsequence) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/adityakollapudi/LeetCode/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
@@ -355,6 +357,7 @@ Readme.md file
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/adityakollapudi/LeetCode/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/adityakollapudi/LeetCode/tree/master/0022-generate-parentheses) |
 | [0856-score-of-parentheses](https://github.com/adityakollapudi/LeetCode/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/adityakollapudi/LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/adityakollapudi/LeetCode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
@@ -381,6 +384,7 @@ Readme.md file
 ## Backtracking
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/adityakollapudi/LeetCode/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/adityakollapudi/LeetCode/tree/master/0039-combination-sum) |
 ## Brainteaser
 |  |
